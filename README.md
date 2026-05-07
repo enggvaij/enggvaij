@@ -1,3 +1,6 @@
+<a name="top"></a>
+
+
 # 👋 Hi, I'm Vaijayanti  
 ### Technologist | Ex‑SFMC Developer | Python & Data Enthusiast  
 
@@ -130,3 +133,5 @@ AMPscript, SQL queries, and automation logic from my SFMC experience.
 💼 **LinkedIn:** www.linkedin.com/in/vaijayanti-shingade-39a82a92  
 
 Let’s collaborate on Python, data, automation, or AI‑driven projects!
+
+[Back to top](#top)
